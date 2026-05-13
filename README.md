@@ -43,3 +43,12 @@ FUTURE IMPROVEMENTS Add advanced DAX calculations Include deeper analytical visu
 CONCLUSION This project demonstrates the ability to work with real-world datasets, perform data cleaning and analysis, build interactive dashboards, and present insights in a structured way.
 
 AUTHOR Nakul Singh Aspiring Data Analyst
+<img width="874" height="489" alt="Screenshot 2026-04-06 033647" src="https://github.com/user-attachments/assets/f9ecb691-fb04-4c14-aef3-102059a5fe78" />
+<img width="861" height="481" alt="Screenshot 2026-04-06 033707" src="https://github.com/user-attachments/assets/517e68bc-4c6f-48eb-94b3-feb5e4924c30" />
+<img width="862" height="484" alt="Screenshot 2026-04-06 033810" src="https://github.com/user-attachments/assets/08b58974-0218-452c-aebf-3172f528d380" />
+<img width="862" height="484" alt="Screenshot 2026-04-06 033823" src="https://github.com/user-attachments/assets/857d0096-30e9-4cb2-ae93-65ccefe0ec96" />
+
+
+
+
+
